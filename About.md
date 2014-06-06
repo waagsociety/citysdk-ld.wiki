@@ -4,7 +4,7 @@ CitySDK Linked Data API links datasets through addressable, real-world objects. 
 
 There is a further entity, the `layer`. Layers are the means through which the data is organized, and through which data is addressed and updated. A layer has an `owner` who will be responsible for the data on that layer. A layer is also the organizational unit through which applications will write to the API. The app reads and processes information from any layer, but writes only to its own layer(s). The base geography data lives in the OpenStreetMap layer (name: `osm`); this basically represents the OSM nodes, ways and relations. The regions live in the `admr` layer, public transport is on the `gtfs` layer. Nodes are uniquely addressable through their `cdk_id`. Although the `cdk_id` of a node is not meant to represent data or information, conventions that we implement, and are handy to remember when exploring the API. For example: `gtfs.line.gvb.25-1` represents southbound GVB tram line 25, `admr.nl.amsterdam` represents the municipality of Amsterdam and `admr.nl.amsterdam_stadsdeel_centrum` represents the city center of Amsterdam.
 
-## the Linked Data API
+## Concept
 
 <table id="about">
   <tr>
