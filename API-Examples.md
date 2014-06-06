@@ -1,4 +1,5 @@
 ## API Examples
+Examples use the Dutch endpoint in Amsterdam:
 
 - [Statistical data of all neighbourhoods in Zwolle](http://api.citysdk.waag.org/admr.nl.zwolle/regions?admr::admn_level=4&layer=cbs&per_page=50)
 - [Rain forecast per neighbourhood in Groningen](http://api.citysdk.waag.org/admr.nl.groningen/regions?admr::admn_level=4&layer=rain)
