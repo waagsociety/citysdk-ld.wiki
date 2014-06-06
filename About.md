@@ -16,14 +16,14 @@ On the right, you see a city. Like more and more cities all over Europe, this ci
 Although many different open datasets are available through this city’s data catalog, it’s not always easy for developers to use the data. Data is offered in different file formats, has unclear update policies and incomplete metadata. When the data is accessible under an open license and offered in a structured and non-propriatory format, the data is rated with three stars.
   </td>
   <td class="number"><div>2</div></td>
-  <td><img src="https://waagsociety.github.io/citysdk-ld/img/0.9/city-02.png" /></td>
+  <td><img src="https://waagsociety.github.io/citysdk-ld/img/0.9/city-02.png" width="300"/></td>
 </tr>
 <tr>
   <td>
 Moreover, it can be difficult to find out that different datasets have data about the same objects. According to the five star model, URIs should be used to uniquely identify objects and links should be created between those objects to define relations; it is not unusual that data about one object is contained in multiple datasets.
   </td>
   <td class="number"><div>3</div></td>
-  <td><img src="https://waagsociety.github.io/citysdk-ld/img/0.9/city-03.png" /></td>
+  <td><img src="https://waagsociety.github.io/citysdk-ld/img/0.9/city-03.png" width="300" /></td>
 </tr>
 <tr>
   <td>
