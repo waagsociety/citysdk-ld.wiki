@@ -9,7 +9,7 @@ On the right, you see a city. Like more and more cities all over Europe, this ci
       </p>
     </td>
     <td class="number"><div>1</div></td>
-    <td><img src="https://waagsociety.github.io/citysdk-ld/img/0.9/city-01.png" /></td>
+    <td><img src="https://waagsociety.github.io/citysdk-ld/img/0.9/city-01.png" width="80%"/></td>
   </tr>
   <tr>
     <td>
