@@ -30,20 +30,20 @@ Moreover, it can be difficult to find out that different datasets have data abou
     The city on the right has decided to use CitySDK to give all individual objects - such as buildings, public parks and bus stops (or train stations, bridges, museums and parking garages) - a unique identifier. This URI can then be used to identify those objects across multiple datasets.
   </td>
   <td class="number"><div>4</div></td>
-  <td><img src="https://waagsociety.github.io/citysdk-ld/img/0.9/city-04.png" /></td>
+  <td><img src="https://waagsociety.github.io/citysdk-ld/img/0.9/city-04.png" width="300"/></td>
 <tr>
   <td>
 All objects with an URI have a geographic location, and are called a node within CitySDK. To those nodes, per layer, key-value data can be added. For example:  the URI of a bus stop can be used to access bus schedules, but also in Open311 service requests, and with the URI of a road, data about planned roadworks and traffic information can be accessed.
   </td>
   <td class="number"><div>5</div></td>  
-  <td><img src="https://waagsociety.github.io/citysdk-ld/img/0.9/city-05.png" /></td>
+  <td><img src="https://waagsociety.github.io/citysdk-ld/img/0.9/city-05.png" width="300"/></td>
 </tr>
 <tr>
   <td>
 Many of the datasets in open data catalog contain data about objects that exist in the real world. This is why CitySDK uses the <a href="http://www.openstreetmap.org/">OpenStreetMap</a> database as a geospatial base layer. Via CitySDK, all nodes, ways and relations from OSM can be used to attach data from other open datasets to. GTFS data will be attached to OSM bus stops and train stations, tourist information will be attached to OSM museums and theatres and planned roadwork data to OSM roads.
   </td>
   <td class="number"><div>6</div></td>  
-  <td><img src="https://waagsociety.github.io/citysdk-ld/img/0.9/city-06.png" /></td>
+  <td><img src="https://waagsociety.github.io/citysdk-ld/img/0.9/city-06.png" width="300"/></td>
 </tr>
 <tr>
   <td>
@@ -61,6 +61,6 @@ Datasets in the following categories are currently accessible for multiple Europ
 </ul>
   </td>
   <td class="number"><div>7</div></td>  
-  <td><img src="https://waagsociety.github.io/citysdk-ld/img/0.9/city-07.png" /></td>
+  <td><img src="https://waagsociety.github.io/citysdk-ld/img/0.9/city-07.png" width="300"/></td>
 </tr>
 </table>
