@@ -6,9 +6,9 @@ The CitySDK Linked Open Data Distribution API is a linked data distribution plat
 
 ## Contents
 
-1. [[About]]
+1. [[About]] (API Guide, concept)
 2. [[Read]] (GET interface)
-3. [[Write]] (PUT/POST/DELETE Interface)
+3. [[Write]] (Authentication, PUT/POST/DELETE Interface)
 4. [[Match]]
 
 ## CitySDK CMS
