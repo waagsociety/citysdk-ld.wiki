@@ -19,6 +19,7 @@ The CitySDK Linked Open Data Distribution API is a linked data distribution plat
 
 4. [[Match]]
 5. [[API Examples]]
+6. [[Installing the LD API]]
 
 ## CitySDK CMS
 
