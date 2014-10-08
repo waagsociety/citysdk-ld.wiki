@@ -1,15 +1,6 @@
-# Overview
+Welcome to the CitySDK Linked Data API wiki.
 
-Welcome to the CitySDK Linked Data API wiki!
-
-0. [[Version 0.9]] (Current)
-1. [[Version 1.0]] (in dev.)
-2. [[Schema]]
-3. [[Parameters]]
-4. [[Client Errors]]
-5. [[HTTP Redirects]]
-6. [[Authentication]]
-7. [[Pagination]]
+- [Installation of development environment](Installing-development-environment)
 
 ## Contact
 
