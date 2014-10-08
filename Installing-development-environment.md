@@ -1,5 +1,3 @@
-# Installation of development environment
-
 This page describes the installation of the CitySDK LD API for development purposes. For installation on a production environment using nginx, see the [wiki](wiki).
 
 Install [PostgreSQL](http://www.postgresql.org/) and [PostGIS](http://postgis.net/), create a database called `citysdk-ld`, and run the following queries:
