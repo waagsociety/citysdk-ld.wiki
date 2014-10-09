@@ -12,11 +12,11 @@ Please note that filters only work for _plural_ URIs, e.g. `.../objects`, `.../l
 
 - Name: `in`
 - Resources: objects
-- parameters:
+- Parameters:
 
-Name         | Type            | Description
-:------------|:----------------|:---------------------------------------------
-`in`         | `cdk_id`        | Select objects geographically inside `cdk_id`
+Name         | Type      | Description
+:------------|:----------|:---------------------------------------------
+`in`         | `cdk_id`  | Select objects geographically inside `cdk_id`
 
 - Example: `/objects?in=admr.city.amsterdam`
 
@@ -24,65 +24,119 @@ Name         | Type            | Description
 
 - Name: `contains`
 - Resources: objects, layers
-- parameters:
+- Parameters:
 
-Name         | Type            | Description
-:------------|:----------------|:----------------------------------------------------
-`contains`   | `cdk_id`        | Select objects which geographically contain `cdk_id`
+Name         | Type     | Description
+:------------|:---------|:----------------------------------------------------
+`contains`   | `cdk_id` | Select objects which geographically contain `cdk_id`
 
 - Example: `/objects?contains=gtfs.stop.21987`
 
-### `
-      bbox: {
-        url_params: [:bbox],
-        resources: [:objects, :layers]
-      },
+### `bbox`
 
-### `
+- Name: `bbox`
+- Resources: objects, layers
+- Parameters:
 
-      nearby: {
-        url_params: [:lat, :lon],
-        resources: [:objects, :layers]
-      },
+Name       | Type                        | Description
+:----------|:----------------------------|:-----------------------------------------
+`bbox`     | double,double,double,double | lat,lon,lat,lon - corners of bounding box
+
+- Example: `/objects?bbox=52.367,4.915,52.3639,4.9562
+
+### `nearby`
+
+- Name: `nearby`
+- Resources: objects, layers
+- Parameters:
+
+Name     | Type     | Description
+:--------|:---------|:----------------------------------------------------
+`lat`    | double   | Latitude of center point
+`lon`    | double   | Longitude of center point
+`radius` | double   | _Optional_. Max. distance in meters from (lat, lon)
+
+- Example: `/objects?lat=52.367&lon=4.915&radius=500`
 
 ## Text filters
 
 ### `title`
 
-      title: {
-        url_params: [:title],
-        resources: [:objects, :layers]
-      },
+- Name: `title`
+- Resources: objects, layers
+- Parameters:
+
+Name      | Type      | Description
+:---------|:----------|:----------------------------------------------------
+`title`   | string    | Find resources with matching `title` field (uses [trigram](http://www.postgresql.org/docs/9.1/static/pgtrgm.html) matching)
+
+- Example: `/objects?title=plein`
 
 ## Data filters
 
-      data: {
-        url_params: /(?<layer>[\w_\.]+)::(?<field>.+)/,
-        resources: [:objects]
-      },
+### `data`
+
+- Name: `data`
+- Resources: objects
+- Parameters:
+
+The data filter uses regular expression parameters, of the following form:
+
+    <layer>::<field>=<value>
+
+Or:
+
+    <layer>::<field>
+
+- Example: `/objects?osm::tourism=museum`
+- Example: `/objects?osm::tourism`
 
 ## Owner filters
 
-      admin: {
-        url_params: [:admin],
-        resources: [:owners]
-      },
+### `admin`
 
+- Name: `admin`
+- Resources: owners
+- Parameters:
+
+Name      | Type       | Description
+:---------|:-----------|:-------------------------------------------------------
+`admin`   | boolean    | Find owners which with or without administrative rights
+
+- Example: `/owners?admin=true`
 
 ## Layer filters
 
-      authoritative: {
-        url_params: [:authoritative],
-        resources: [:layers]
-      },
-      category: {
-        url_params: [:category],
-        resources: [:layers]
-      }
+### `authoritative`
 
-    }
+- Name: `authoritative`
+- Resources: layers
+- Parameters:
 
-    type: {
-      url_params: [:type],
-      resources: [:layers]
-    }
+Name            | Type       | Description
+:---------------|:-----------|:-------------------------------------------------------
+`authoritative` | boolean    | Find layers with or without authoritative flag
+
+- Example: `/layers?authoritative=true`
+
+### `category`
+
+- Name: `category`
+- Resources: layers
+- Parameters:
+
+Name       | Type      | Description
+:----------|:----------|:-------------------------------------------------------
+`category` | string    | Find layers
+
+- Example: `/layers?category=tourism`
+
+### `type`
+
+- Name: `type`
+- Resources: layers
+- Parameters:
+
+Name     | Type      | Description
+:--------|:----------|:-------------------------------------------------------
+`type`   | string    | Find layers of a certain `rdf:type`
