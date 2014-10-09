@@ -27,11 +27,11 @@ Users who are familiar with the URI structure of the old version of the API (ver
 
 ### Pagination
 
-- [Filters](Filters)
+- [Pagination](Pagination)
 
 ### Formats
 
-- [Filters](Filters)
+- [Formats](Formats)
 
 ### Semantic data
 
