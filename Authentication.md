@@ -1,4 +1,4 @@
-All `PUT`, `POST` 'PATCH` and `DELETE` operations require authentication. Once authenticated, set the `X-Auth` header of the requests you do to be the session key.
+All `PUT`, `POST`, `PATCH` and `DELETE` operations require authentication. Once authenticated, set the `X-Auth` header of the requests you do to be the session key.
 
 URI                | Parameters         | Description
 :------------------|:-------------------|:----------------------------------------------------------
