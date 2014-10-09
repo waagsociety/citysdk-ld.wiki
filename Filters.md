@@ -1,33 +1,88 @@
-__DRAFT__
+Filters can be used to retrieve resources with selected attributes - for example, they can be used to:
 
-Examples:
+- select all objects which geographically lie in a certain area,
+- select all layers with a certain category,
+- select all objects with certain key/value data.
 
-`/layers/waterlevel/nodes?filter={"filter":"lt","params":["level",50]}`
-`/objects?in=admr.nl.amsterdam`
-`/layers?q=amsterdam`
+Please note that filters only work for _plural_ URIs, e.g. `.../objects`, `.../layers`.
 
-Filters can only be used in 'plural' URIs, e.g. `.../objects`, `.../layers`.
+## Geographic filters
 
-What can be filtered:
+### `in`
 
-- Search for objects/layers/owners - geographically, name, date, members, layers, etc.
-- Search inside object data, on fields, use semantics
+- Name: `in`
+- Resources: objects
+- parameters:
 
-### Filters
+Name         | Type            | Description
+:------------|:----------------|:---------------------------------------------
+`in`         | `cdk_id`        | Select objects geographically inside `cdk_id`
 
-Filter      | Resource        | Parameters                | Description
-:-----------|:----------------|:--------------------------|:-----------------------------
-`layers`    | objects         | `layer,...`               | All objects with data on layer
-`in`        | objects, layers | `cdk_id`                  | All objects geographically inside object `cdk_id`
-`contains`  | objects         | `cdk_id`                  | All administrative regions containing `<cdk_id>`
-`member`    | objects         | `cdk_id`                  | All objects with object `<cdk_id>` as a member
-`name`      | all             | `string`                  |
-`eq`        | objects         | `[layer,] field, value`   |
-`lt`        | objects         | `[layer,] field, value`   |
-`gt`        | objects         | `[layer,] field, value`   |
+- Example: `/objects?in=admr.city.amsterdam`
 
-### Shorthands
+### `contains`
 
-in
-name
-osm::tourism > eq
+- Name: `contains`
+- Resources: objects, layers
+- parameters:
+
+Name         | Type            | Description
+:------------|:----------------|:----------------------------------------------------
+`contains`   | `cdk_id`        | Select objects which geographically contain `cdk_id`
+
+- Example: `/objects?contains=gtfs.stop.21987`
+
+### `
+      bbox: {
+        url_params: [:bbox],
+        resources: [:objects, :layers]
+      },
+
+### `
+
+      nearby: {
+        url_params: [:lat, :lon],
+        resources: [:objects, :layers]
+      },
+
+## Text filters
+
+### `title`
+
+      title: {
+        url_params: [:title],
+        resources: [:objects, :layers]
+      },
+
+## Data filters
+
+      data: {
+        url_params: /(?<layer>[\w_\.]+)::(?<field>.+)/,
+        resources: [:objects]
+      },
+
+## Owner filters
+
+      admin: {
+        url_params: [:admin],
+        resources: [:owners]
+      },
+
+
+## Layer filters
+
+      authoritative: {
+        url_params: [:authoritative],
+        resources: [:layers]
+      },
+      category: {
+        url_params: [:category],
+        resources: [:layers]
+      }
+
+    }
+
+    type: {
+      url_params: [:type],
+      resources: [:layers]
+    }
