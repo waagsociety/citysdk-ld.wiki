@@ -42,7 +42,7 @@ Name       | Type                        | Description
 :----------|:----------------------------|:-----------------------------------------
 `bbox`     | double,double,double,double | lat,lon,lat,lon - corners of bounding box
 
-- Example: `/objects?bbox=52.367,4.915,52.3639,4.9562
+- Example: `/objects?bbox=52.367,4.915,52.3639,4.9562`
 
 ### `nearby`
 
@@ -140,3 +140,5 @@ Name       | Type      | Description
 Name     | Type      | Description
 :--------|:----------|:-------------------------------------------------------
 `type`   | string    | Find layers of a certain `rdf:type`
+
+- Example: `/layers?type=cdk:OSM`
