@@ -2,13 +2,55 @@ Welcome to the CitySDK Linked Data API wiki.
 
 __TODO__: introduction about CitySDK LD API
 
+Users who are familiar with the URI structure of the old version of the API (version 0.9) should have a look at the [wiki page](Differences) comparing the old and new version.
+
 ## Installation
 
 - [Installation of development environment](Installing-development-environment)
 
 ## API
 
-URIs structure, authentication, entities: see [API](API)!
+### Resources
+
+- `/layers`: [Layers](Layers)
+- `/owners`: [Owners](Owners)
+- `/objects`: [Objects](Objects)
+- `/`: [Endpoints](Endpoints)
+
+### Authentication
+
+- [Authentication](Authentication)
+
+### Filters
+
+- [Filters](Filters)
+
+### Pagination
+
+- [Filters](Filters)
+
+### Formats
+
+- [Filters](Filters)
+
+### Semantic data
+
+- [Semantic data](Semantic data)
+
+### Versioning
+
+By default, the latest version of the API is used. Specific API versions can be selected by
+setting the Accept header:
+
+    vnd.citysdk+json; version=1.0
+    vnd.citysdk+turtle; version=1.0
+
+Useful links:
+
+- https://developer.github.com/v3/media/#beta-v3-and-the-future
+- http://blog.steveklabnik.com/posts/2011-07-03-nobody-understands-rest-or-http
+- http://stackoverflow.com/questions/972226/how-to-version-rest-uris/975394#975394
+- http://www.troyhunt.com/2014/02/your-api-versioning-is-wrong-which-is.html
 
 ## Contact
 
