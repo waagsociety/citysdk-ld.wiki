@@ -16,7 +16,7 @@ Install [Memcached](http://memcached.org/), and make sure it's running.
 
 Clone the CitySDK LD API repository and install all necessary Ruby gems:
 
-    $ git clone https://github.com/waagsociety/citysdk-ld.wiki
+    $ git clone https://github.com/waagsociety/citysdk-ld
     $ cd citysdk-ld
     $ bundle install
 
