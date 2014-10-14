@@ -10,7 +10,7 @@ Old                                        | New
 `/admr.nl.amsterdam/ptstops`               | `/layers/gtfs.stops/objects?in=admr.nl.amsterdam`
 `/gtfs.stop.082411/select/now`             | `/objects/gtfs.stop.082411/layers/gtfs.stops.now`
 `/nodes?layer=osm,artsholland`             | `/objects?query={"layers":["osm","artsholland"]}` (or shorthand `?layers=osm,artsholland`)
-'/nodes?layer=osm&osm::tourism=museum`     | `/layers/osm/objects?osm::tourism=museum
+`/nodes?layer=osm&osm::tourism=museum`     | `/layers/osm/objects?osm::tourism=museum`
 
 ## Public transport data
 
