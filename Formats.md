@@ -16,3 +16,5 @@ This is the default output format. All resources with geographic information (ob
 
 - `&format=turtle`
 - `Accept: text/turtle`
+
+Objects are serialized to Turtle with Ruby's [RDF::Turtle](https://github.com/ruby-rdf/rdf-turtle) - object data is only serialized if a valid JSON-LD context is available for the requested layer(s).

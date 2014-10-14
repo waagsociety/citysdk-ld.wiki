@@ -35,7 +35,7 @@ Users who are familiar with the URI structure of the old version of the API (ver
 
 ### Semantic data
 
-- [Semantic data](Semantic data)
+- [Semantic data](Semantic-data)
 
 ### Versioning
 

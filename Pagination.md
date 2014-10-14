@@ -1,6 +1,6 @@
 ## Pagination filters
 
-By default, only ten resources are returned for _plural_ queries (e.g. `/objects`, `/layers`). Use the pagination parameters described below to change this.
+By default, only ten resources are returned for _plural_ queries (e.g. `/objects`, `/layers`). Use the pagination parameters described below to request more (or less) resources per page.
 
 The API uses the [`Link` header](https://developer.github.com/v3/#link-header) to set pagination information.
 
