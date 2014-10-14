@@ -1,4 +1,4 @@
-Welcome to the CitySDK Linked Data API wiki.
+Welcome to the CitySDK Linked Data API wiki. This wiki contains an _early version_ of the documentation of the CitySDK LD API.
 
 __TODO__: introduction about CitySDK LD API
 
@@ -11,6 +11,8 @@ Users who are familiar with the URI structure of the old version of the API (ver
 ## API
 
 ### Resources
+
+The pages below describe the URI structure of the API, and entities returned by those URIs.
 
 - `/layers`: [Layers](Layers)
 - `/owners`: [Owners](Owners)
