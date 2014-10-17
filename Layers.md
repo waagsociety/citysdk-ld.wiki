@@ -80,7 +80,7 @@ Field                | Optional | Type   | Description
 `name`               |          | String | Field's name
 `type`               |          | String | Type/class of objects in layer - [`rdf:type`](http://www.w3.org/TR/rdf-schema/#ch_type)
 `unit`               | Yes      | String | URI of unit
-`lang`               | Yes      | String | Language - [xml:lang](http://www.w3.org/TR/REC-rdf-syntax/#section-Syntax-languages)
+`lang`               | Yes      | String | Language (only for string types) - [`xml:lang`](http://www.w3.org/TR/REC-rdf-syntax/#section-Syntax-languages)
 `equivalentProperty` | Yes      | String | [`owl:equivalentProperty`](http://www.w3.org/TR/owl-ref/#equivalentProperty-def)
 `description`        | Yes      | String | Description
 
