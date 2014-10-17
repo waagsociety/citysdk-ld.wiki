@@ -90,6 +90,7 @@ FeatureCollection example:
       "geometry": {
         "type": "Point",
         "coordinates": [5.10177, 52.09132]
+      }
     }
   ]
 }
@@ -170,6 +171,7 @@ Example:
       "geometry": {
         "type": "Point",
         "coordinates": [5.10177, 52.09132]
+      }
     }
   ]
 }
