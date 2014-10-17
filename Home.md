@@ -8,7 +8,7 @@ CitySDK is creating a toolkit for the development of digital services within cit
 
 #### Introduction to the CitySDK LD API
 
-The Linked Data API offers unified and direct access to open transport, mobility and geo data from government, commercial and crowd sources alike. It is designed to work closely with other open source projects as OpenTripPlanner, Analyst, Open311 and OpenStreetMap.
+The Linked Data API offers unified and direct access to open transport, mobility and geo data from government, commercial and crowd sources alike. It is designed to work closely with other open source projects as [OpenTripPlanner](http://www.opentripplanner.org/), [Analyst](http://www.opentripplanner.org/analyst/), [Open311](http://www.open311.org/) and [OpenStreetMap](http://www.openstreetmap.org/).
 
 Independent of file format, refresh rate or granularity open data is easily accessible for commercial use, research and software developers. Thanks to the unique, open design the API can be linked to all national and international systems and is interoperable with European standards. Queries the LD API can answer are for example:
 
