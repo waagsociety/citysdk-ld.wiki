@@ -93,6 +93,7 @@ FeatureCollection example:
     }
   }
 }
+```
 
 #### Editing a single object
 
@@ -172,6 +173,7 @@ Example:
     }
   }
 }
+```
 
 ### Object data
 

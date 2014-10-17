@@ -4,7 +4,7 @@ Filters can be used to retrieve resources with selected attributes - for example
 - select all layers with a certain category,
 - select all objects with certain key/value data.
 
-Please note that filters only work for _plural_ URIs, e.g. `.../objects`, `.../layers`.
+Please note that filters only work for _plural_ URIs, e.g. `/objects`, `/layers`.
 
 ## Geographic filters
 
