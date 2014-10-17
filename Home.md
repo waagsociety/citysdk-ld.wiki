@@ -1,6 +1,6 @@
 Welcome to the CitySDK Linked Data API wiki. This wiki contains an _early version_ of the documentation of the CitySDK LD API.
 
-### Project CitySDK
+#### Project CitySDK
 
 CitySDK is creating a toolkit for the development of digital services within cities. With open and interoperable digital service interfaces, CitySDK enables a more efficient utilisation of the expertise and know-how of developer communities. See the [CitySDK project website](http://www.citysdk.eu) for a comprehensive overview of the complete CitySDK toolkit.
 
