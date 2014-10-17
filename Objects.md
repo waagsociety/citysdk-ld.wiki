@@ -91,7 +91,7 @@ FeatureCollection example:
         "type": "Point",
         "coordinates": [5.10177, 52.09132]
     }
-  }
+  ]
 }
 ```
 
@@ -171,7 +171,7 @@ Example:
         "type": "Point",
         "coordinates": [5.10177, 52.09132]
     }
-  }
+  ]
 }
 ```
 
