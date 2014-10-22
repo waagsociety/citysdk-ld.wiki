@@ -39,7 +39,7 @@ Field           | Optional | Type             | Description
 `licence`       |          | String           | Name of license, or link to licence
 `owner`         | Yes      | String           | Owner name
 `authoritative` | Yes      | Boolean          | Whether layer can be used as authoritative base layer
-`rdf:type`      | Yes      | String           | Owner of the new layer - if omitted, authenticated owner is used
+`rdf_type`      | Yes      | String           | Owner of the new layer - if omitted, authenticated owner is used
 `@context`      | Yes      | JSON object      | JSON-LD context - see [semantic data](Semantic-data) page
 `fields`        | Yes      | Array of fields  | Layer's fields - see [semantic data](Semantic-data) page
 
@@ -54,7 +54,7 @@ Example:
   "dataSources": ["http://www.amsterdam.nl/data/streetlights"],
   "category": "civic",
   "subcategory": "streetlights",
-  "rdf:type": "osm:StreetLight",
+  "rdf_type": "osm:StreetLight",
   "licence": "Public domain",
   "fields": [
     {
@@ -78,7 +78,7 @@ __TODO:__ explain!
 Field                | Optional | Type   | Description
 :--------------------|:---------|:-------|:-------------------------------------
 `name`               |          | String | Field's name
-`type`               |          | String | Type/class of objects in layer - [`rdf:type`](http://www.w3.org/TR/rdf-schema/#ch_type)
+`type`               |          | String | Type/class of objects in layer - [`rdf_type`](http://www.w3.org/TR/rdf-schema/#ch_type)
 `unit`               | Yes      | String | URI of unit
 `lang`               | Yes      | String | Language (only for string types) - [`xml:lang`](http://www.w3.org/TR/REC-rdf-syntax/#section-Syntax-languages)
 `equivalentProperty` | Yes      | String | [`owl:equivalentProperty`](http://www.w3.org/TR/owl-ref/#equivalentProperty-def)
