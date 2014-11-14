@@ -8,7 +8,7 @@ Install [PostgreSQL](http://www.postgresql.org/) and [PostGIS](http://postgis.ne
 
 By default, PostgreSQL is configured to use little resources - it might be a good idea to [tune the configuration file](http://big-elephants.com/2012-12/tuning-postgres-on-macos/) somewhat.
 
-By default, the API expects access to this new database by using username `postgres` and password `postgres` (but you can edit `config.development.json` to change this).
+By default, the API expects access to this new database by using username `postgres` and password `postgres` (but you can edit `config.development.json` to change this). Note: _please don't use the @ sign in either your postgres username or password!_
 
 Install [osm2pgsql](http://wiki.openstreetmap.org/wiki/Osm2pgsql).
 
