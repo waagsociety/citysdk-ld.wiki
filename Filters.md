@@ -139,6 +139,6 @@ Name       | Type      | Description
 
 Name     | Type      | Description
 :--------|:----------|:-------------------------------------------------------
-`type`   | string    | Find layers of a certain `rdf:type`
+`type`   | string    | Find layers with a certain `rdf_type`
 
 - Example: `/layers?type=cdk:OSM`
