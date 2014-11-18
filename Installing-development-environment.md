@@ -50,6 +50,34 @@ Import the OSM file into the API:
 
 If the script is finished, you can access OSM data via the API: [http://localhost:9292/layers/osm/objects](http://localhost:9292/layers/osm/objects).
 
+__By default, the importer expects a new, empty database named `osm`, accessible with the same database user and password the API uses, and the `postgis` and `hstore` extensions installed.__ You can change the OpenStreetMap importer's default database options by adding an `osm` section in `config.development.json`, like so:
+
+```json
+{
+  "osm": {
+     "host": "localhost",
+    "database": "citysdk-ld",
+    "user": "postgres",
+    "password": "postgres"
+  }
+}
+```
+
+Alternatively, you can use the `-d` option, if you just want to use a different database:
+
+    $ ruby importers/osm/osm_importer.rb -f ~/Downloads/amsterdam_netherlands.osm.pbf -d openstreetmap
+
+Or, if you don't want to create a new database for the OpenStreetMap importer, you can use the API's default database:
+
+    $ ruby importers/osm/osm_importer.rb -f ~/Downloads/amsterdam_netherlands.osm.pbf -d citysdk-ld
+
+The importer will use OSM data available in the database instead of a OSM file, if a database with the following tables is encountered:
+
+    planet_osm_point
+    planet_osm_line
+    planet_osm_polygon
+    planet_osm_rels
+
 ### GTFS
 
 Documentation coming soon.
