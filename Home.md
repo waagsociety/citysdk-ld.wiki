@@ -44,13 +44,13 @@ The pages below describe the URI structure of the API, and entities returned by 
 
 - [Filters](Filters)
 
-### Pagination
+### Pagination and counting
 
 - [Pagination](Pagination)
 
 ### Formats
 
-- [Formats](Formats)
+The API supports two serialization formats: [JSON-LD](http://json-ld.org/) and GeoJSON. The JSON-LD serialization adds semantic data to the default GeoJSON output. If you want just the GeoJSON, you can specify
 
 ### Semantic data
 

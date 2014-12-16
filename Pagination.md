@@ -27,3 +27,17 @@ Name       | Type       | Description
 `page`     | integer    | Page number of returned page
 
 - Example: `/objects?page=100`
+
+### `count`
+
+- Name: `count`
+- Resources: all
+- Parameters:
+
+Name       | Type       | Description
+:----------|:-----------|:-------------------------------------------------------
+`count`    | boolean    | Determines whether the API should count the __total__ amount or available results
+
+- Example: `/objects?count`
+
+The resulting number will be available in the `X-Result-Count` HTTP header.
