@@ -44,6 +44,10 @@ Download OpenStreetMap file (in this example, we'll use the Amsterdam [OSM Metro
 
     $ wget -P ~/Downloads https://s3.amazonaws.com/metro-extracts.mapzen.com/amsterdam_netherlands.osm.pbf
 
+The OSM importer needs the `CITYSDK_CONFIG` environment variable set to the path of a [CitySDK LD API configuration file](https://github.com/waagsociety/citysdk-ld/blob/master/config.example.json). This file specifies an API endpoint URL, as well as login credentials. You can set `CITYSDK_CONFIG` with `export`:
+
+    export CITYSDK_CONFIG=<path to CitySDK configuration file>
+
 Import the OSM file into the API:
 
     $ ruby importers/osm/osm_importer.rb -f ~/Downloads/amsterdam_netherlands.osm.pbf
