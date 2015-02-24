@@ -1,4 +1,3 @@
-__TODO:__ explain fields, JSON-LD's `@context`, etc, etc, etc!
+## Semantic Data
 
-- http://www.w3.org/TR/json-ld/#the-context
-- http://json-ld.org/playground/index.html
+The CitySDK LD API outputs GeoJSON, semantically enriched with [JSON-LD](http://json-ld.org/). More detailed information about the API's output is coming soon, for now you can try the [JSON-LD Playground](http://json-ld.org/playground/index.html#startTab=tab-normalized&json-ld=http://api.citysdk.waag.org/layers/admr/objects?geom=false)...

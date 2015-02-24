@@ -59,7 +59,7 @@ __By default, the importer expects a new, empty database named `osm`, accessible
 ```json
 {
   "osm": {
-     "host": "localhost",
+    "host": "localhost",
     "database": "citysdk-ld",
     "user": "postgres",
     "password": "postgres"

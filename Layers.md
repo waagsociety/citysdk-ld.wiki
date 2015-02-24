@@ -1,4 +1,4 @@
-## URI structure
+## URI structure: Layers
 
 The following request are allowed on the `/layers` endpoint. The data column specifies the object expected in the request's body data. All `PUT`, `POST`, `PATCH` and `DELETE` operations require [authentication](Authentication).
 
@@ -10,8 +10,8 @@ URI                                   | Data            | Description
 `PATCH /layers/:layer`                | Layer           | Edit a layer
 `DELETE '/layers/:layer/`             |                 | Delete a layer
 `GET /layers/:layer/owners`           |                 | Return all owners associated with single layer
-`GET /layers/:layer/@context`         |                 | Return JSON-LD context of single layer
-`PUT /layers/:layer/@context`         | JSON-LD context | Overwrite JSON-LD context of single layer
+`GET /layers/:layer/context`          |                 | Return JSON-LD context of single layer
+`PUT /layers/:layer/context`          | JSON-LD context | Overwrite JSON-LD context of single layer
 `GET /layers/:layer/objects`          |                 | Return all objects with data on single layer
 `DELETE /layers/:layer/objects`       |                 | Delete all objects from a single layer
 `POST /layers/:layer/objects`         | Object(s)       | Create one or more objects with data on single layer, and/or add data to existing objects
@@ -33,14 +33,14 @@ Field           | Optional | Type             | Description
 `name`          |          | String           | Layer name of layer - must be alphanumeric
 `title`         |          | String           | Title
 `description`   |          | String           | Description
-`dataSources`   |          | Array of strings | Layer's data sources - array of URLs
+`data_sources`  |          | Array of strings | Layer's data sources - array of URLs
 `category`      |          | String           | One of the following categories: `geography`, `natural`, `cultural`, `civic`, `tourism`, `mobility`, `administrative`, `environment`, `health`, `education`, `security`, `commercial`
 `subcategory`   |          | String           | Subcategory
 `licence`       |          | String           | Name of license, or link to licence
+`rdf_type`      |          | String           | Owner of the new layer - if omitted, authenticated owner is used
 `owner`         | Yes      | String           | Owner name
 `authoritative` | Yes      | Boolean          | Whether layer can be used as authoritative base layer
-`rdf_type`      | Yes      | String           | Owner of the new layer - if omitted, authenticated owner is used
-`@context`      | Yes      | JSON object      | JSON-LD context - see [semantic data](Semantic-data) page
+`context`       | Yes      | JSON object      | JSON-LD context - see [semantic data](Semantic-data) page
 `fields`        | Yes      | Array of fields  | Layer's fields - see [semantic data](Semantic-data) page
 
 Example:
@@ -51,7 +51,7 @@ Example:
   "owner": "municipality",
   "title": "Street lights",
   "description": "All street lights in Amsterdam",
-  "dataSources": ["http://www.amsterdam.nl/data/streetlights"],
+  "data_sources": ["http://www.amsterdam.nl/data/streetlights"],
   "category": "civic",
   "subcategory": "streetlights",
   "rdf_type": "osm:StreetLight",
@@ -63,15 +63,11 @@ Example:
       "description": "Height of street light"
     }
   ],
-  "@context": {
+  "context": {
     "height": "xsd:integer"
   }
 }
 ```
-
-#### Authoritative layers
-
-__TODO:__ explain!
 
 ### Field
 
@@ -81,7 +77,7 @@ Field                | Optional | Type   | Description
 `type`               |          | String | Type/class of objects in layer - [`rdf_type`](http://www.w3.org/TR/rdf-schema/#ch_type)
 `unit`               | Yes      | String | URI of unit
 `lang`               | Yes      | String | Language (only for string types) - [`xml:lang`](http://www.w3.org/TR/REC-rdf-syntax/#section-Syntax-languages)
-`equivalentProperty` | Yes      | String | [`owl:equivalentProperty`](http://www.w3.org/TR/owl-ref/#equivalentProperty-def)
+`equivalent_property`| Yes      | String | [`owl:equivalentProperty`](http://www.w3.org/TR/owl-ref/#equivalentProperty-def)
 `description`        | Yes      | String | Description
 
 Example:
@@ -91,7 +87,7 @@ Example:
   "name": "height",
   "type": "xsd:integer",
   "unit": "cdk:units/meter",
-  "equivalentProperty": "schema:height",
+  "equivalent_property": "schema:height",
   "description": "Height of street light post in meters"
 }
 ```

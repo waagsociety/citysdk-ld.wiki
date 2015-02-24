@@ -1,4 +1,4 @@
-## URI structure
+## URI structure: Objects
 
 The following request are allowed on the `/objects` endpoint. The data column specifies the object expected in the request's body data. All `PUT`, `POST`, `PATCH` and `DELETE` operations require [authentication](Authentication).
 
